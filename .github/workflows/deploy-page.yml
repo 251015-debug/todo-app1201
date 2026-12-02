@@ -34,6 +34,8 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: out
+      - name: 公開 URL を Summary に書く
+        run: echo "公開しました：${{ steps.deployment.outputs.page_url }}" >> "$GITHUB_STEP_SUMMARY"
 
   deploy:
     needs: build

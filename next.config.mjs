@@ -1,14 +1,4 @@
-// next.config.mjs
-const isGithubPages = process.env.GITHUB_PAGES === 'true'
-
 /** @type {import('next').NextConfig} */
-const nextConfig = {
-  output: isGithubPages ? 'export' : undefined,
-  basePath: isGithubPages ? '/todo-app1201' : '',
-  trailingSlash: isGithubPages,
-  images: {
-    unoptimized: isGithubPages,
-  },
-}
+const nextConfig = {}
 
 export default nextConfig
